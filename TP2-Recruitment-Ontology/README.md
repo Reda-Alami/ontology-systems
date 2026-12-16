@@ -24,10 +24,6 @@ An application connects a candidate and a job posting. Interviews belong to appl
 5. Perform the temporary consistency tests on a copy and restore the baseline afterwards.
 
 
-## Reasoning Results — Recruitment
-
-The following are expected entailments from the course, adapted to the renamed individuals. They are not an execution log from this generated ontology.
-
 ### Class classification
 
 | Subclass | Superclass | Cause |
