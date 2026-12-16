@@ -63,20 +63,6 @@ The student reported completing the classification and realisation checks. The f
 
 The lack of a recorded product does not imply non-customer status under the Open World Assumption.
 
-## Consistency Tests
-
-The student reported completing the following tests. The table records expected outcomes and reproducible test changes; it is not an automated execution log. Restore the original ontology after each test.
-
-| Exercise | Temporary change | Expected result |
-|---|---|---|
-| 5.3 | Create ProbeAccount as subclass of CurrentAccount and SavingsAccount | Unsatisfiable class; ontology consistent |
-| 5.4 | NorthBranch holdsProduct JointSavings | Inconsistent (Branch and Party disjoint) |
-| 5.5 | SalmaCurrent managedAt NorthBranch in addition to CentralBranch | Inconsistent (functional property, distinct branches) |
-| 5.6 | Create CityBranch and assert AcmeAccount managedAt CityBranch | Consistent; CityBranch sameAs CentralBranch |
-| 5.7 | Create Aya (Person, age 16) and AyaLoan (PersonalLoan, issuedBy GlobalBank); assert Aya hasLoan AyaLoan | Inconsistent (adult loan rule and functional age) |
-| 5.8a | BadLoan (PersonalLoan) isSecuredBy Car7 (Vehicle) | Inconsistent (max 0 Asset) |
-| 5.8b | Youssef hasRiskLevel highRisk in addition to lowRisk | Inconsistent (functional property and disjoint risk classes) |
-
 ### Additional classification checks
 
 - Removing account/product disjointness temporarily prevents the inference PremiumPackage subclassOf ComprehensivePackage. Restore the disjointness axioms.
