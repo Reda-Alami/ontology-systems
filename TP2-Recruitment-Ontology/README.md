@@ -23,9 +23,6 @@ An application connects a candidate and a job posting. Interviews belong to appl
 4. Run the DL queries below, selecting Instances and Subclasses as appropriate.
 5. Perform the temporary consistency tests on a copy and restore the baseline afterwards.
 
-## Verification status
-
-The generated OWL file was parsed and structurally checked. Expected entailments are course-derived and still require local HermiT verification.
 
 ## Reasoning Results — Recruitment
 
