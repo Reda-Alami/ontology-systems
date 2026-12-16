@@ -76,9 +76,6 @@ Protégé may display only the most specific classes. The other types are entail
 
 No data analyst qualification is asserted or required by the DataAnalystJob class. Junior and senior candidates cannot overlap because yearsOfExperience is functional and the integer intervals do not intersect. The absence of a recorded fact is not a negative assertion.
 
-## Consistency Tests — Recruitment
-
-Expected outcomes from the original exercise. Use a separate copy of the OWL file for each experiment and restore the baseline after each. The final ontology contains no temporary test entities or assertions.
 
 | Exercise | Temporary change | Expected outcome | Explanation |
 |---|---|---|---|
