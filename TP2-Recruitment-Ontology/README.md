@@ -93,8 +93,7 @@ For 5.6, remove the temporary language individual, relation and distinctness ass
 
 ## DL Queries — Recruitment
 
-Use Manchester syntax in Protégé with HermiT active. Tick Instances and Subclasses (not only direct subclasses). If entities are displayed with `recruitment:` prefixes, use those prefixes or the editor's autocomplete. Expected named instances below are adapted from the course; actual reasoner execution is still required.
-
+Use Manchester syntax in Protégé with HermiT active. Tick Instances and Subclasses (not only direct subclasses). If entities are displayed with `recruitment:` prefixes, use those prefixes or the editor's autocomplete. 
 | # | Question | Manchester expression | Expected instances | Relevant subclasses |
 |---|---|---|---|---|
 | 1 | Who are the candidates? | `Candidate` | Nour, Adam, Omar | InternalCandidate, SeniorCandidate, JuniorCandidate |
