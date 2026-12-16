@@ -1,0 +1,1768 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:recruitment="http://www.example.org/ontologies/recruitment#"
+   xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#onSiteMode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#OnSite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#submittedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N81d6a0564bad491692d40040fcf4c944">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#PhoneScreen"/>
+    <rdf:rest rdf:nodeID="Ncf70cd11b9e14254a5266c6293d96386"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Freelance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#ContractType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Job_DataAnalyst">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#DataAnalystJob"/>
+    <recruitment:postedBy rdf:resource="http://www.example.org/ontologies/recruitment#TechCorp"/>
+    <recruitment:hasLocation rdf:resource="http://www.example.org/ontologies/recruitment#Cork"/>
+    <recruitment:hasWorkMode rdf:resource="http://www.example.org/ontologies/recruitment#remoteMode"/>
+    <recruitment:requiresSkill rdf:resource="http://www.example.org/ontologies/recruitment#SQLSkill"/>
+    <recruitment:requiresSkill rdf:resource="http://www.example.org/ontologies/recruitment#PythonSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N66621f3c8bce4abab8d93dad94a8aa25">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="Nbfcea02f25e042388767d1751d58e323"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N96c2f6817ec24835a5afa983fff331d7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasInterview"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbb39bb0dc2704e96a3b3e8de57c40576">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#conductedBy"/>
+    <owl:someValuesFrom rdf:nodeID="N08eec9e500534525bf876b2de4d67f9d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6f7c40f7e4d64f5898ed7aef96b1d04a">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <rdf:rest rdf:nodeID="Nea22588298404fd5867bd90ad7186702"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Nour">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <recruitment:hasSkill rdf:resource="http://www.example.org/ontologies/recruitment#JavaSkill"/>
+    <recruitment:hasSkill rdf:resource="http://www.example.org/ontologies/recruitment#PythonSkill"/>
+    <recruitment:hasSkill rdf:resource="http://www.example.org/ontologies/recruitment#SQLSkill"/>
+    <recruitment:hasSkill rdf:resource="http://www.example.org/ontologies/recruitment#EnglishSkill"/>
+    <recruitment:hasSkill rdf:resource="http://www.example.org/ontologies/recruitment#FrenchSkill"/>
+    <recruitment:hasQualification rdf:resource="http://www.example.org/ontologies/recruitment#NourMSc"/>
+    <recruitment:isRepresentedBy rdf:resource="http://www.example.org/ontologies/recruitment#TalentHub"/>
+    <recruitment:yearsOfExperience rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</recruitment:yearsOfExperience>
+    <recruitment:hasEmail rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nour@example.org</recruitment:hasEmail>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nda3b7d750a2a4362a3c7f37a2079d45f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Ne30ce578335f496e83b6a3831eaf5200"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Remote">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#WorkMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6993ffe8910f4a2dbed9781d08ca2ad4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasLocation"/>
+    <owl:hasValue rdf:resource="http://www.example.org/ontologies/recruitment#Ireland"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1bf925c3ab124f519249f48249426544">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Location"/>
+    <rdf:rest rdf:nodeID="N7ce598eeab7a46adb8f2a41122cc7943"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb03724d2f3e94a93a10226964baed7cd">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#English"/>
+    <rdf:rest rdf:nodeID="Nc2ee0163bf5146a6bab708b542e9af72"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#isColleagueOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#PhoneScreen">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N53b03ea71cb64b508cc8372a0afa6814">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#isLocatedIn"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#Country"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N874af1442f9f4ffe943d3d0a3ddbfea0">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdf:rest rdf:nodeID="N458c6ac96d034bf694b54e7d92500021"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3a4efe508bad4ce3b51808f782f34e98">
+    <rdf:first rdf:nodeID="Nc4ba257edfbd452ea52a737787dd7edb"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbd2821d951414d61bac2b4cd00eda441">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Communication"/>
+    <rdf:rest rdf:nodeID="N9f9cd0fc8a664bdc8a68b9c0215cc230"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nef8ee82f7a3a4c9e9eefa107e0dd44ee">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#interviewing"/>
+    <rdf:rest rdf:nodeID="N893faf65d3614f2cb8a15f2ef367a969"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Job_BackendDev">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#SoftwareDeveloperJob"/>
+    <recruitment:postedBy rdf:resource="http://www.example.org/ontologies/recruitment#TechCorp"/>
+    <recruitment:hasLocation rdf:resource="http://www.example.org/ontologies/recruitment#Dublin"/>
+    <recruitment:hasWorkMode rdf:resource="http://www.example.org/ontologies/recruitment#hybridMode"/>
+    <recruitment:hasContractType rdf:resource="http://www.example.org/ontologies/recruitment#permanentContract"/>
+    <recruitment:requiresSkill rdf:resource="http://www.example.org/ontologies/recruitment#JavaSkill"/>
+    <recruitment:salaryMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">55000.0</recruitment:salaryMin>
+    <recruitment:salaryMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">75000.0</recruitment:salaryMax>
+    <recruitment:jobTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Backend Developer</recruitment:jobTitle>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb0091d5c594c4a97b4f47587b64039e3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N412b113ca6dd44f6be064eb74f8edf3a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne84d435b6cf24532b0e11afc6dbbfa95">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Ncab3db32e6634ddea688c910f7f99526"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#France">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Country"/>
+    <recruitment:isLocatedIn rdf:resource="http://www.example.org/ontologies/recruitment#Europe"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#hasSubmitted">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <owl:inverseOf rdf:resource="http://www.example.org/ontologies/recruitment#submittedBy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Dublin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#City"/>
+    <recruitment:isLocatedIn rdf:resource="http://www.example.org/ontologies/recruitment#Ireland"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#StrongInterview">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+    <owl:equivalentClass rdf:nodeID="N34e82e71749b4741b1729f9b76f11226"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7ce598eeab7a46adb8f2a41122cc7943">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#ApplicationStatus"/>
+    <rdf:rest rdf:nodeID="N8e2935bcbf5c433a96a5363f1722c6b9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#expectedSalary">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Int_Adam_Phone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#PhoneScreen"/>
+    <recruitment:isInterviewFor rdf:resource="http://www.example.org/ontologies/recruitment#App_Adam_HR"/>
+    <recruitment:conductedBy rdf:resource="http://www.example.org/ontologies/recruitment#Sara"/>
+    <recruitment:interviewScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">42</recruitment:interviewScore>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Teamwork">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#SoftSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#hasStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#ApplicationStatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc7c5fde8d8fb47e3886b77312744c9dd">
+    <rdf:first rdf:nodeID="N8c3ee82bf509404cb031dea6e8caa4df"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#receivedApplication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#hasContractType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#ContractType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#WeakInterview">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+    <owl:equivalentClass rdf:nodeID="N00b5257d4098488cad83aa64152c0bb4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N901f69a09ad74170a02ce748a6768dee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#requiresSkill"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Python">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#ProgrammingSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb673cfc525ce44fe9458d0f12db309c2">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Spanish"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Region">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Location"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Job_HRAssistant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#HRAssistantJob"/>
+    <recruitment:postedBy rdf:resource="http://www.example.org/ontologies/recruitment#GreenRetail"/>
+    <recruitment:hasLocation rdf:resource="http://www.example.org/ontologies/recruitment#Paris"/>
+    <recruitment:hasWorkMode rdf:resource="http://www.example.org/ontologies/recruitment#onSiteMode"/>
+    <recruitment:hasContractType rdf:resource="http://www.example.org/ontologies/recruitment#fixedTermContract"/>
+    <recruitment:requiresSkill rdf:resource="http://www.example.org/ontologies/recruitment#CommunicationSkill"/>
+    <recruitment:requiresSkill rdf:resource="http://www.example.org/ontologies/recruitment#EnglishSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c9ee0e964634c59b1e8ed661c24f179">
+    <rdf:first rdf:nodeID="N96c2f6817ec24835a5afa983fff331d7"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N518cb004b5cd45f5b4d3de8b942eb640">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#requiresSkill"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#English"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfbfa6b71690b423db723ba4cc1c4d97c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#requiresSkill"/>
+    <owl:allValuesFrom rdf:nodeID="N35c76e2dfcce4b6685b87275bc83ffb1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6660524b858c40978bdde717f8c87312">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Freelance"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6460a85b21334d2f8ddb33517c6a4daf">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="N90748ae1e5c1443bb57d7b05e45aab85"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Postgraduate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <owl:equivalentClass rdf:nodeID="Ne6d30a88f8ee4abe8645145b048b60d7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neb257b89d53b4e918481e482585b383a">
+    <rdf:first rdf:nodeID="N4cd07346a5a448c9b1a849969c4bb465"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N09966dc80d1a4db79595dacb6b03aae0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#submittedBy"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e5fa2c599d842c2b3e03e04af5fae33">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Hybrid"/>
+    <rdf:rest rdf:nodeID="N6f27d1d6bc1e44a08ccec22a01b17846"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0a76c9eb3cba480f927632bf2afa56ce">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#requiresSkill"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#ProgrammingSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N31f4234910d44873877c2536f23bca4a">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#ProgrammingSkill"/>
+    <rdf:rest rdf:nodeID="N250ef03a8afd48dbb74b524a0ea25219"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#ApplicationStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Nf6ee7c19f2a14d6f9ccb468d221b89e4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Employer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Organisation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#English">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#LanguageSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf7e889b59b8e4f5baa4c7b952a803a19">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="N689a719bcbd7433089feabcb11462950"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#SQL">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4408b45890334af3b35de659c8a75099">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Country"/>
+    <rdf:rest rdf:nodeID="N4cfb783f0d2d4e2385e1e5c017105ef0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N92a2df7f24a2451180d30b84569725ce">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasSkill"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#SQL"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6d562c14ba2f4c22bb400b70263f6c4c">
+    <rdf:first rdf:nodeID="Nd52fe9f0683c4e6b9d552a67db08e121"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#ValuePartition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#isInterviewFor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#offered">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#ApplicationStatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N955ba9d653ac412d94c54a2d4f8b80eb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N95ca48510e734785975e296f7321c41c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Candidate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <owl:equivalentClass rdf:nodeID="N8ffb98b20b114dac81294069b18fc105"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N34e82e71749b4741b1729f9b76f11226">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N6ad3f53300e74f8e84b2f2371223c2d2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#rejected">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#ApplicationStatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Country">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Location"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd3532157beeb48bcbb2da79ee8845063">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasContractType"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.example.org/ontologies/recruitment#ContractType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0aa898132b86463888d7f119270b3056">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <rdf:rest rdf:nodeID="Na2bc7cf54b5b47f5ba74b409597f15b9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8c78831b864542d98fe631ec82c8c3d1">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Organisation"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8b7d8e6561a0451a96dece2c494a3fe1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#requiresSkill"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#Python"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#postedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Organisation"/>
+    <owl:inverseOf rdf:resource="http://www.example.org/ontologies/recruitment#posts"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne9e97215b8a049baad7e71b28fcac4c6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#isInterviewFor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N689a719bcbd7433089feabcb11462950">
+    <rdf:first rdf:nodeID="N98b8d6eac8864917b1a8012716fd2762"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neec6605d00e140478e7150887aca629b">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Degree"/>
+    <rdf:rest rdf:nodeID="N0b3d2f281dae483c8aa64b6524570820"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne48904afdbdc4979a41065bcf44cff1d">
+    <rdf:first rdf:nodeID="N6993ffe8910f4a2dbed9781d08ca2ad4"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4553771fda64424f85807d2584e73ab9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Neb7ef4a76d374298ae8ae93cb1caf44b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#interviewScore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+    <rdfs:range rdf:nodeID="N6460a85b21334d2f8ddb33517c6a4daf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N974f1031b80b4bbc9559dd5044f4d994">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#postedBy"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9805380a9be8401289bf8646aa88652f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nc334bb82677c48fc907859b8051d77e5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5380086812374729a4a8f0bb18b50478">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N6e23dbe31a63408d9fde1698d20de648"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5e81d16632f740c6a68606a56077e164">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdf:rest rdf:nodeID="Neca6584e9e4e4af786eed48bebc2fd7f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#interviewing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#ApplicationStatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N95b71cd72c6e44678986c0b121a21707">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#forPosition"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#appliedToOrganisation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Organisation"/>
+    <owl:propertyChainAxiom rdf:nodeID="Nceceee1b979f4bc3a700c12369673c37"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1e9b3a3fef504fd59062cfe7efefdb0d">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#offered"/>
+    <rdf:rest rdf:nodeID="Nb8719c5286de48ceb706e3603ca46eae"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1f76b5001b9a4c11885ec5856723ae59">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#SoftSkill"/>
+    <rdf:rest rdf:nodeID="Naee6167c0c184fc6ab6f71831a79e532"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc0f9aca8ca014c32bebf99d2ebce4c73">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N2fc89cce8a504b6eb215b5b2a4640ef5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#TechJob">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <owl:equivalentClass rdf:nodeID="N0c3fd8dc12e44eb5b83549986a4f3d24"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd2d50b99bf264c9a825ec01951779c9b">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdf:rest rdf:nodeID="N4537fc341dd142b68566ad65d7e88e54"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Int_Nour_HR">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#HRInterview"/>
+    <recruitment:isInterviewFor rdf:resource="http://www.example.org/ontologies/recruitment#App_Nour_Backend"/>
+    <recruitment:conductedBy rdf:resource="http://www.example.org/ontologies/recruitment#Sara"/>
+    <recruitment:interviewScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">78</recruitment:interviewScore>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#InternalCandidate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <owl:equivalentClass rdf:nodeID="N4553771fda64424f85807d2584e73ab9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#salaryMax">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#ClosedApplication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <owl:equivalentClass rdf:nodeID="N3b4c4e36e2e74c8e87959ce1013a0c4f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Karim">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <recruitment:worksFor rdf:resource="http://www.example.org/ontologies/recruitment#TechCorp"/>
+    <recruitment:hasSkill rdf:resource="http://www.example.org/ontologies/recruitment#JavaSkill"/>
+    <recruitment:isColleagueOf rdf:resource="http://www.example.org/ontologies/recruitment#Omar"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#yearsOfExperience">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ned5b971ea1664ac0a0742bd810ec40bf">
+    <rdf:first rdf:nodeID="N734720ddf7934a8694fec2a0a4d7d982"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Recruiter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <owl:equivalentClass rdf:nodeID="Nfe4c46d7765c421d8ccdf2259444f749"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2d84f1639b2c47b1b099559a01805663">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasStatus"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.example.org/ontologies/recruitment#ApplicationStatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#remoteMode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Remote"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#hasWorkMode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#WorkMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne03cbdd6d91d4e9a8f89b2790a32b6c6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasLocation"/>
+    <owl:hasValue rdf:resource="http://www.example.org/ontologies/recruitment#Europe"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8b91537758cf4258bc840f6db68da910">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#App_Nour_Backend">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <recruitment:submittedBy rdf:resource="http://www.example.org/ontologies/recruitment#Nour"/>
+    <recruitment:forPosition rdf:resource="http://www.example.org/ontologies/recruitment#Job_BackendDev"/>
+    <recruitment:hasStatus rdf:resource="http://www.example.org/ontologies/recruitment#shortlisted"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N011b6f01fe3d4f9f92e7155c72e9b684">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#forPosition"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N90748ae1e5c1443bb57d7b05e45aab85">
+    <rdf:first rdf:nodeID="N587d816789f74f00a667ad9c8b4a1bf1"/>
+    <rdf:rest rdf:nodeID="Nd18c39eb95d843dc8b08f1b0b86dd401"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3b9513b8ae25474bb8395f1cea701f56">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Neec6605d00e140478e7150887aca629b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Permanent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#ContractType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nacafa32b213b4a80a019df7a6d3c0b7a">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Paris"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N458c6ac96d034bf694b54e7d92500021">
+    <rdf:first rdf:nodeID="N71e011b518b14d9abc8b464f4fac300d"/>
+    <rdf:rest rdf:nodeID="N03453ea131074d8eafa1edf09836d589"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7053516d1c434badbf94d95d2ba8f151">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#offered"/>
+    <rdf:rest rdf:nodeID="N6b69f7d4169f41d58a36ae3dc6ed9dbe"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2d0a05c23369445e8344ef8336439bd2">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Candidate"/>
+    <rdf:rest rdf:nodeID="N2a0dc93dec21475da402df6da48074d4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1122841566f34f34bd4edd4a4b59bec6">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#interviewing"/>
+    <rdf:rest rdf:nodeID="N7053516d1c434badbf94d95d2ba8f151"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#ContractType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#ValuePartition"/>
+    <owl:equivalentClass rdf:nodeID="N8cf2b2c2d86848c3aa27048f60714e2b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#appliedTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <owl:propertyChainAxiom rdf:nodeID="Nfe65dde917424fcc8eb8692f40aae96b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Spanish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#LanguageSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Adam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <recruitment:hasSkill rdf:resource="http://www.example.org/ontologies/recruitment#CommunicationSkill"/>
+    <recruitment:hasSkill rdf:resource="http://www.example.org/ontologies/recruitment#EnglishSkill"/>
+    <recruitment:hasQualification rdf:resource="http://www.example.org/ontologies/recruitment#AdamBSc"/>
+    <recruitment:yearsOfExperience rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</recruitment:yearsOfExperience>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#submitted">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#ApplicationStatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#RecruitmentAgency">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Organisation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#FrenchSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#French"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd52fe9f0683c4e6b9d552a67db08e121">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasQualification"/>
+    <owl:someValuesFrom rdf:nodeID="N969cab0936464c1f9bf45123fc29395e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#App_Omar_Data">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <recruitment:submittedBy rdf:resource="http://www.example.org/ontologies/recruitment#Omar"/>
+    <recruitment:forPosition rdf:resource="http://www.example.org/ontologies/recruitment#Job_DataAnalyst"/>
+    <recruitment:hasStatus rdf:resource="http://www.example.org/ontologies/recruitment#submitted"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#requiresSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#CommunicationSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Communication"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8ffb98b20b114dac81294069b18fc105">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N2fc8d1fc43ad425fb43490243262b400"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#posts">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Organisation"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Cork">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#City"/>
+    <recruitment:isLocatedIn rdf:resource="http://www.example.org/ontologies/recruitment#Ireland"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#FixedTerm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#ContractType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#EuropeanJob">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <owl:equivalentClass rdf:nodeID="Nfa94e41c89b14fa488898156a1a236a6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#App_Adam_HR">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <recruitment:submittedBy rdf:resource="http://www.example.org/ontologies/recruitment#Adam"/>
+    <recruitment:forPosition rdf:resource="http://www.example.org/ontologies/recruitment#Job_HRAssistant"/>
+    <recruitment:hasStatus rdf:resource="http://www.example.org/ontologies/recruitment#rejected"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6ef858452b094e0eb79994761b00697b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#requiresSkill"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#Communication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#MultiStageApplication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <owl:equivalentClass rdf:nodeID="Nf89565f37e564fa3b9045a5918de45de"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#SQLSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#SQL"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N549aa1e4ec754a99b756865324dcff66">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#worksFor"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#Organisation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N452428568aa34cee9d09239d513ac697">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#requiresSkill"/>
+    <owl:allValuesFrom rdf:nodeID="N6385e1f2318149b28a084a0577d15890"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#TechnicalInterview">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+    <rdfs:subClassOf rdf:nodeID="Nbb39bb0dc2704e96a3b3e8de57c40576"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#forPosition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <owl:inverseOf rdf:resource="http://www.example.org/ontologies/recruitment#receivedApplication"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#DataScienceProfile">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <owl:equivalentClass rdf:nodeID="N0a26e5c21921411c8b062db116228ec1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N80a4b3f8beec4511ac1f3de54b5d0125">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="N9586981b471f41e1bc90dcff857261c5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2fc89cce8a504b6eb215b5b2a4640ef5">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Communication"/>
+    <rdf:rest rdf:nodeID="N001b33a9873d45c895319b0f335c3d27"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfe65dde917424fcc8eb8692f40aae96b">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#hasSubmitted"/>
+    <rdf:rest rdf:nodeID="N95b71cd72c6e44678986c0b121a21707"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N45dd5eb7dd3d4f45b6a742a80180445d">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Python"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N80e77ad78ef74ae394dbe8239989bfa2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasWorkMode"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#Remote"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#HRAssistantJob">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdfs:subClassOf rdf:nodeID="N6ef858452b094e0eb79994761b00697b"/>
+    <rdfs:subClassOf rdf:nodeID="N518cb004b5cd45f5b4d3de8b942eb640"/>
+    <rdfs:subClassOf rdf:nodeID="N452428568aa34cee9d09239d513ac697"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7fe26a34f32f43dca32e62df0a20a58d">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#hired"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3d452e750b774ae2afda558b87139383">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#interviewing"/>
+    <rdf:rest rdf:nodeID="N1e9b3a3fef504fd59062cfe7efefdb0d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N60777689b5394e5fa7920c8299a99ec0">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#MasterDegree"/>
+    <rdf:rest rdf:nodeID="N137d6a8914854d1dba6c4800831481e2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#permanentContract">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Permanent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#HRInterview">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2967bf463e71470189c6fdb8610a97be">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Hybrid"/>
+    <rdf:rest rdf:nodeID="N92fe49295552441da3aa5f81043ef299"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2920bc0199e244298a43475d682f6b2b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#postedBy"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.example.org/ontologies/recruitment#Organisation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N16d4403f38a64132ab4883fe46f578d9">
+    <rdf:first rdf:nodeID="N549aa1e4ec754a99b756865324dcff66"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Location">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4537fc341dd142b68566ad65d7e88e54">
+    <rdf:first rdf:nodeID="N9129fb195f8f4f7a9ff1e240fa809152"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#shortlisted">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#ApplicationStatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0a26e5c21921411c8b062db116228ec1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N874af1442f9f4ffe943d3d0a3ddbfea0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne067009c64b448ad9e38694ed97b30ec">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdf:rest rdf:nodeID="N6d562c14ba2f4c22bb400b70263f6c4c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N137d6a8914854d1dba6c4800831481e2">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#PhD"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N272de2f15cca45cc98b61b311ff0e5e4">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#PhD"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9586981b471f41e1bc90dcff857261c5">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Europe"/>
+    <rdf:rest rdf:nodeID="N177d125265bb41c59a80bfa0db57392e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N010a9b408f844e3b9ee7438fcbe18bad">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#requiresSkill"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#ProgrammingSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Hybrid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#WorkMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N59be6f029e81413ba96e57e32bed381f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N21524d10813b4839a1c01cbd264cfb2a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nef1dcaef3e0c496394e1eb2c6ab8b511">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nb03724d2f3e94a93a10226964baed7cd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nefb98198f17d4d64bd61540c0d5e84f5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#salaryMax"/>
+    <owl:someValuesFrom rdf:nodeID="N4a3af3ac41e740e4babe652e9d8b8c09"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naee6167c0c184fc6ab6f71831a79e532">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#LanguageSkill"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndfecfbce89b04631a93cc30c29d24955">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Skill"/>
+    <rdf:rest rdf:nodeID="N60602e2789af4ef49fdc0eb4e7098f74"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7e8b67c5105d4776ba73a7099d0daabd">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#FixedTerm"/>
+    <rdf:rest rdf:nodeID="N6660524b858c40978bdde717f8c87312"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#IrishJob">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <owl:equivalentClass rdf:nodeID="N5380086812374729a4a8f0bb18b50478"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N21524d10813b4839a1c01cbd264cfb2a">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#submitted"/>
+    <rdf:rest rdf:nodeID="N1f21ea15bf264e43a8ec2cd300f84abe"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Skill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4cd07346a5a448c9b1a849969c4bb465">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#yearsOfExperience"/>
+    <owl:someValuesFrom rdf:nodeID="N66621f3c8bce4abab8d93dad94a8aa25"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc4ba257edfbd452ea52a737787dd7edb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#interviewScore"/>
+    <owl:someValuesFrom rdf:nodeID="N7e094747db2c4bd98721fc3eba565b8c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#requiresQualification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Qualification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Sara">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <recruitment:worksFor rdf:resource="http://www.example.org/ontologies/recruitment#TalentHub"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#NourMSc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#MasterDegree"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd6e0e31df5714cd4bf6d0ce6df0e5c85">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="N173fd659566345748a7eb48d40e679f1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5ce4db72e80147a9855a8831e280307d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#conducts"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2a0dc93dec21475da402df6da48074d4">
+    <rdf:first rdf:nodeID="N8e5c115a46ba4942ad29f320194a308e"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N412b113ca6dd44f6be064eb74f8edf3a">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#TechnicalSkill"/>
+    <rdf:rest rdf:nodeID="N1f76b5001b9a4c11885ec5856723ae59"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na568874c1521412f8c4c96724d5fedc3">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#City"/>
+    <rdf:rest rdf:nodeID="N4408b45890334af3b35de659c8a75099"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#isLocatedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Location"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Location"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd1253f3856aa4c3f873c772acb60887e">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Cork"/>
+    <rdf:rest rdf:nodeID="Nacafa32b213b4a80a019df7a6d3c0b7a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6f85e3ba9fe04a4199bcc25fa9c15e58">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#shortlisted"/>
+    <rdf:rest rdf:nodeID="N3d452e750b774ae2afda558b87139383"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7e615504ffb2413f89883b4d909235e2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N5f62995ac30f401785b115b4fdf5fa21"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1758547e34784a199d65f087db346a44">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdf:rest rdf:nodeID="N0aa898132b86463888d7f119270b3056"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Internship">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdfs:subClassOf rdf:nodeID="N310a92d222104f8e85dbcd57516a6b7e"/>
+    <rdfs:subClassOf rdf:nodeID="Nefb98198f17d4d64bd61540c0d5e84f5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#hasQualification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Qualification"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3e350f88ef434e90975f6b2d7ee7ed74">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Employee"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc0dc87b0997e4f20932903265e3e4e67">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <rdf:rest rdf:nodeID="Nc7c5fde8d8fb47e3886b77312744c9dd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na2bc7cf54b5b47f5ba74b409597f15b9">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+    <rdf:rest rdf:nodeID="Ndfecfbce89b04631a93cc30c29d24955"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#GreenRetail">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Employer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#WorkMode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#ValuePartition"/>
+    <owl:equivalentClass rdf:nodeID="Ned89740bfbe440c491fcb274176d9f01"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncab3db32e6634ddea688c910f7f99526">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdf:rest rdf:nodeID="N3df8f74097c44d0eb5fdfa34598da304"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Certification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Qualification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Interviewer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <owl:equivalentClass rdf:nodeID="Ne84d435b6cf24532b0e11afc6dbbfa95"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N893faf65d3614f2cb8a15f2ef367a969">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#offered"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfaa832204d024f13ac782160ecc8e330">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#worksFor"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#RecruitmentAgency"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N426bc7f264be4c4a94cf5afed99582fb">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#France"/>
+    <rdf:rest rdf:nodeID="N216659f82e50467a84adc81a6544e850"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2fc8d1fc43ad425fb43490243262b400">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdf:rest rdf:nodeID="N85bf9fe42c0d4ce3932fc328ed94518e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne6d30a88f8ee4abe8645145b048b60d7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Ne067009c64b448ad9e38694ed97b30ec"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc334bb82677c48fc907859b8051d77e5">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdf:rest rdf:nodeID="Nbd6750256ee449be99bd2c2dfe3081aa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#ActiveApplication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <owl:equivalentClass rdf:nodeID="Nfa160a73a8a8417eaf78feb68ec81261"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3543fef0d6484e96836dc7824b6cf12a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#requiresQualification"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#BachelorDegree"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N61b49eaa8a684d769ff8395c479290c8">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#hired"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N00b5257d4098488cad83aa64152c0bb4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nc02c2c3a89c940778a4f8faba0cce218"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Organisation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#OnSite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#WorkMode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N78687885fddc4dbab85a7d669b60dc13">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <rdf:rest rdf:nodeID="N6c9ee0e964634c59b1e8ed661c24f179"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nceceee1b979f4bc3a700c12369673c37">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#appliedTo"/>
+    <rdf:rest rdf:nodeID="N974f1031b80b4bbc9559dd5044f4d994"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd18c39eb95d843dc8b08f1b0b86dd401">
+    <rdf:first rdf:nodeID="Nb91c8ab944ca4d50b7458c3678a784d0"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#SoftwareDeveloperJob">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdfs:subClassOf rdf:nodeID="N0a76c9eb3cba480f927632bf2afa56ce"/>
+    <rdfs:subClassOf rdf:nodeID="N3543fef0d6484e96836dc7824b6cf12a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9526f80a791042d9b9a13f56f12c88eb">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#ContractType"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Int_Nour_Tech">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#TechnicalInterview"/>
+    <recruitment:isInterviewFor rdf:resource="http://www.example.org/ontologies/recruitment#App_Nour_Backend"/>
+    <recruitment:conductedBy rdf:resource="http://www.example.org/ontologies/recruitment#Karim"/>
+    <recruitment:interviewScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">86</recruitment:interviewScore>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Omar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <recruitment:worksFor rdf:resource="http://www.example.org/ontologies/recruitment#TechCorp"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2fc690fa932b4e2eab518b09c720d159">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N1174db0b64a24826b943cbc4e18c31b2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N543a8512401b43059b7f317005f35daf">
+    <rdf:first rdf:nodeID="Nb7421cdca74f4a4aa1035ce17e4303ef"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#TechnicalSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7e094747db2c4bd98721fc3eba565b8c">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="N31c2734bc5954b8d9f97b8e885fbc619"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8e2935bcbf5c433a96a5363f1722c6b9">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#ValuePartition"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne30ce578335f496e83b6a3831eaf5200">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdf:rest rdf:nodeID="Ne333808fd5c84cf6a7d7085dbcf8f058"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf6315e795d3446d5a8d9231bdc9bcfd5">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#isLocatedIn"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Application">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="N09966dc80d1a4db79595dacb6b03aae0"/>
+    <rdfs:subClassOf rdf:nodeID="N011b6f01fe3d4f9f92e7155c72e9b684"/>
+    <rdfs:subClassOf rdf:nodeID="N2d84f1639b2c47b1b099559a01805663"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0b3d2f281dae483c8aa64b6524570820">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Certification"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#JuniorCandidate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <owl:equivalentClass rdf:nodeID="N60e137e60e4e4f539e0262a1a59c21a2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N98b8d6eac8864917b1a8012716fd2762">
+    <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</xsd:maxExclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb7421cdca74f4a4aa1035ce17e4303ef">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasSkill"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#TechnicalSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#hired">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#ApplicationStatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc02c2c3a89c940778a4f8faba0cce218">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+    <rdf:rest rdf:nodeID="Nb5c6f59f2df24becb95e8be3ce08c9b5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3df8f74097c44d0eb5fdfa34598da304">
+    <rdf:first rdf:nodeID="N5ce4db72e80147a9855a8831e280307d"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Paris">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#City"/>
+    <recruitment:isLocatedIn rdf:resource="http://www.example.org/ontologies/recruitment#France"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb5c6f59f2df24becb95e8be3ce08c9b5">
+    <rdf:first rdf:nodeID="Ne3d8076e77d44d1cb69316374a07355d"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#PythonSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Python"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N803dab08e6574af2970adfe5babd17f6">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#hasLocation"/>
+    <rdf:rest rdf:nodeID="Nf6315e795d3446d5a8d9231bdc9bcfd5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N35c76e2dfcce4b6685b87275bc83ffb1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N239a545c0ec74f4d89febd88bd3bc680"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N001b33a9873d45c895319b0f335c3d27">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Leadership"/>
+    <rdf:rest rdf:nodeID="N9eefd46722984db49b519ec37b2a90fd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#MasterDegree">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Degree"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#AdamBSc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#BachelorDegree"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc2ee0163bf5146a6bab708b542e9af72">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#French"/>
+    <rdf:rest rdf:nodeID="Nb673cfc525ce44fe9458d0f12db309c2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5f62995ac30f401785b115b4fdf5fa21">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#WorkMode"/>
+    <rdf:rest rdf:nodeID="N9526f80a791042d9b9a13f56f12c88eb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Degree">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Qualification"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8cf2b2c2d86848c3aa27048f60714e2b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nfe09de2e4e3643348ae731b409a652a5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N71e011b518b14d9abc8b464f4fac300d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasSkill"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#Python"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf6ee7c19f2a14d6f9ccb468d221b89e4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N89d909f3ac7641ed87bdc6c500e26410"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7d25105ee9ad47e09a35f7d8387a6bcb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Na568874c1521412f8c4c96724d5fedc3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#hasSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Agent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfe09de2e4e3643348ae731b409a652a5">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Permanent"/>
+    <rdf:rest rdf:nodeID="N7e8b67c5105d4776ba73a7099d0daabd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1f21ea15bf264e43a8ec2cd300f84abe">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#shortlisted"/>
+    <rdf:rest rdf:nodeID="Nef8ee82f7a3a4c9e9eefa107e0dd44ee"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9eefd46722984db49b519ec37b2a90fd">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Teamwork"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4a3af3ac41e740e4babe652e9d8b8c09">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <owl:withRestrictions rdf:nodeID="Ned5b971ea1664ac0a0742bd810ec40bf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#DataAnalystJob">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdfs:subClassOf rdf:nodeID="N65166d0c60be4cfb933e28103fdc75d7"/>
+    <rdfs:subClassOf rdf:nodeID="N8b7d8e6561a0451a96dece2c494a3fe1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb8719c5286de48ceb706e3603ca46eae">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#rejected"/>
+    <rdf:rest rdf:nodeID="N7fe26a34f32f43dca32e62df0a20a58d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#RemoteJob">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <owl:equivalentClass rdf:nodeID="Nb3157d4dfe2a4968a0536a3817653eb8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N89d909f3ac7641ed87bdc6c500e26410">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#submitted"/>
+    <rdf:rest rdf:nodeID="N1059f7c2df4a43b2aa260c8290662bca"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N60e137e60e4e4f539e0262a1a59c21a2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N2d0a05c23369445e8344ef8336439bd2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Ireland">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Country"/>
+    <recruitment:isLocatedIn rdf:resource="http://www.example.org/ontologies/recruitment#Europe"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#French">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#LanguageSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7b6609dcb3d6443d8fd5cd1f18edde23">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasSubmitted"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3abe35673c2b4fad9ff46cbfcc99d2aa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasStatus"/>
+    <owl:someValuesFrom rdf:nodeID="N926980ed141646798db4b9af1b830ffb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbeb0eaf4ab76472784b17c06a8bcdae7">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Agent"/>
+    <rdf:rest rdf:nodeID="N1758547e34784a199d65f087db346a44"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfe4c46d7765c421d8ccdf2259444f749">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N81685ccca12f4ad3a8dca933b2573e2f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#worksFor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Organisation"/>
+    <owl:inverseOf rdf:resource="http://www.example.org/ontologies/recruitment#hasEmployee"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N167a42b422324dcd9afb924e43b4e62d">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdf:rest rdf:nodeID="N78127b7488554ee1a1f12fdbb9cad60f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#hasEmployee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Organisation"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9f9911412bcd44bb94a15b7a3ee5d2c1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasSkill"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.example.org/ontologies/recruitment#LanguageSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#fixedTermContract">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#FixedTerm"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N78127b7488554ee1a1f12fdbb9cad60f">
+    <rdf:first rdf:nodeID="N80e77ad78ef74ae394dbe8239989bfa2"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc6e47eaf9c6a4aa8adcd6261e85d35b5">
+    <rdf:first rdf:nodeID="Nfaa832204d024f13ac782160ecc8e330"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbfcea02f25e042388767d1751d58e323">
+    <rdf:first rdf:nodeID="N8b91537758cf4258bc840f6db68da910"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb84fc62501bc4654b86da7ba7654492b">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#hired"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9129fb195f8f4f7a9ff1e240fa809152">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#requiresQualification"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#Degree"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N03453ea131074d8eafa1edf09836d589">
+    <rdf:first rdf:nodeID="N92a2df7f24a2451180d30b84569725ce"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#GraduateJob">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <owl:equivalentClass rdf:nodeID="N4cb44e8f320e4552a15489abb59d282a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N95ca48510e734785975e296f7321c41c">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#BachelorDegree"/>
+    <rdf:rest rdf:nodeID="N985aa1e8467a49ec8233420f43c015cd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N239a545c0ec74f4d89febd88bd3bc680">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#SoftSkill"/>
+    <rdf:rest rdf:nodeID="N34fa82f93b7f4042991e5222b08a61ba"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N83c7fac1a5a04fb291f1ec37b1d710a6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N8761e1e8c3d34bcdb89c9658fe8a4cea"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N378ce8fcdb094644b18032f452e02e2e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Na07b1049e7d44f429f1777d61e30ab34"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#conductedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <owl:inverseOf rdf:resource="http://www.example.org/ontologies/recruitment#conducts"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N310a92d222104f8e85dbcd57516a6b7e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasContractType"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#FixedTerm"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7af396b258ea440e862b570162423abe">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdf:rest rdf:nodeID="N543a8512401b43059b7f317005f35daf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9f9cd0fc8a664bdc8a68b9c0215cc230">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#English"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#hasEmail">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N65166d0c60be4cfb933e28103fdc75d7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#requiresSkill"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#SQL"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#SeniorCandidate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <owl:equivalentClass rdf:nodeID="N2fc690fa932b4e2eab518b09c720d159"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Java">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#ProgrammingSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N87fe00d97b70454faf717931e2f060b0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#conductedBy"/>
+    <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbd6750256ee449be99bd2c2dfe3081aa">
+    <rdf:first rdf:nodeID="Nfbfa6b71690b423db723ba4cc1c4d97c"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#conducts">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6e23dbe31a63408d9fde1698d20de648">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdf:rest rdf:nodeID="Ne48904afdbdc4979a41065bcf44cff1d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N967bd9aa95c34d98889bb544704ca03f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nbeb0eaf4ab76472784b17c06a8bcdae7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N985aa1e8467a49ec8233420f43c015cd">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#MasterDegree"/>
+    <rdf:rest rdf:nodeID="N272de2f15cca45cc98b61b311ff0e5e4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#BachelorDegree">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Degree"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne333808fd5c84cf6a7d7085dbcf8f058">
+    <rdf:first rdf:nodeID="N9f9911412bcd44bb94a15b7a3ee5d2c1"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#hybridMode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Hybrid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#hasInterview">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+    <owl:inverseOf rdf:resource="http://www.example.org/ontologies/recruitment#isInterviewFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N926980ed141646798db4b9af1b830ffb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="Nc5355197839745b3b9ebc4ec1345cdab"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N248c7370945f48969497184e07aa87e6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="N5458486220164a6fa2fea414a515639c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Europe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Region"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9d18796f0dc54a50a30e94a4633c792b">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#FixedTerm"/>
+    <rdf:rest rdf:nodeID="N560f7a75d83b4f03b346ab6b9860f764"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N216659f82e50467a84adc81a6544e850">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Dublin"/>
+    <rdf:rest rdf:nodeID="Nd1253f3856aa4c3f873c772acb60887e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na07b1049e7d44f429f1777d61e30ab34">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Remote"/>
+    <rdf:rest rdf:nodeID="N2e5fa2c599d842c2b3e03e04af5fae33"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfa94e41c89b14fa488898156a1a236a6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N5e81d16632f740c6a68606a56077e164"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N177d125265bb41c59a80bfa0db57392e">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Ireland"/>
+    <rdf:rest rdf:nodeID="N426bc7f264be4c4a94cf5afed99582fb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3b4c4e36e2e74c8e87959ce1013a0c4f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N6f7c40f7e4d64f5898ed7aef96b1d04a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndb2380138fa64e5aa7ac37d529f087ff">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Employer"/>
+    <rdf:rest rdf:nodeID="N2bae61af92354070b80ebc426da22527"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#JobPosting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="N2920bc0199e244298a43475d682f6b2b"/>
+    <rdfs:subClassOf rdf:nodeID="N901f69a09ad74170a02ce748a6768dee"/>
+    <rdfs:subClassOf rdf:nodeID="Nd3532157beeb48bcbb2da79ee8845063"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#LanguageSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb91c8ab944ca4d50b7458c3678a784d0">
+    <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</xsd:maxInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#City">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Location"/>
+    <rdfs:subClassOf rdf:nodeID="N53b03ea71cb64b508cc8372a0afa6814"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#jobTitle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c77022761eb4b3e981b546f54d42b08">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nefb215ae5d2f4a348a61d127458965b9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Qualification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4cfb783f0d2d4e2385e1e5c017105ef0">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Region"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2711d9b802d64a8db4910a96a1191db5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N81d6a0564bad491692d40040fcf4c944"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nefb215ae5d2f4a348a61d127458965b9">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Java"/>
+    <rdf:rest rdf:nodeID="N45dd5eb7dd3d4f45b6a742a80180445d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#TalentHub">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#RecruitmentAgency"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Communication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#SoftSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5458486220164a6fa2fea414a515639c">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#submitted"/>
+    <rdf:rest rdf:nodeID="N6f85e3ba9fe04a4199bcc25fa9c15e58"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#salaryMin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N37e8f1d735dd4a3f96f71da100c5361b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N9f6e46f6d5fc48cf9b6103b1917d24d5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb3157d4dfe2a4968a0536a3817653eb8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N167a42b422324dcd9afb924e43b4e62d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N31c2734bc5954b8d9f97b8e885fbc619">
+    <rdf:first rdf:nodeID="Ndcb194c40c0842daa35b67dcb02caa58"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2bae61af92354070b80ebc426da22527">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#RecruitmentAgency"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neb7ef4a76d374298ae8ae93cb1caf44b">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Candidate"/>
+    <rdf:rest rdf:nodeID="N3e350f88ef434e90975f6b2d7ee7ed74"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ned89740bfbe440c491fcb274176d9f01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Ncbe2d0829dcd4e65a0baa5c1649aafa1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne3d8076e77d44d1cb69316374a07355d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#interviewScore"/>
+    <owl:someValuesFrom rdf:nodeID="Nf7e889b59b8e4f5baa4c7b952a803a19"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#isRepresentedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#RecruitmentAgency"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#MultilingualPerson">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <owl:equivalentClass rdf:nodeID="Nda3b7d750a2a4362a3c7f37a2079d45f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#ShortlistedApplication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <owl:equivalentClass rdf:nodeID="Ndf1832954c83428c8c85e8ac3bee6061"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Interview">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="Ne9e97215b8a049baad7e71b28fcac4c6"/>
+    <rdfs:subClassOf rdf:nodeID="N87fe00d97b70454faf717931e2f060b0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N250ef03a8afd48dbb74b524a0ea25219">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#SQL"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#PhD">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Degree"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbe60e761b01a4f7ba1ea54c651918bd7">
+    <rdf:first rdf:nodeID="N010a9b408f844e3b9ee7438fcbe18bad"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N83ee4223aa8646f595eb1a43dfc24b5a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasStatus"/>
+    <owl:someValuesFrom rdf:nodeID="N59be6f029e81413ba96e57e32bed381f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#hasLocation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdfs:range rdf:resource="http://www.example.org/ontologies/recruitment#Location"/>
+    <owl:propertyChainAxiom rdf:nodeID="N803dab08e6574af2970adfe5babd17f6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8e5c115a46ba4942ad29f320194a308e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#yearsOfExperience"/>
+    <owl:someValuesFrom rdf:nodeID="Nd6e0e31df5714cd4bf6d0ce6df0e5c85"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#EnglishSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#English"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb7d1c886bfc14ef5b5a3b8c5ae3421f8">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Permanent"/>
+    <rdf:rest rdf:nodeID="N9d18796f0dc54a50a30e94a4633c792b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8761e1e8c3d34bcdb89c9658fe8a4cea">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdf:rest rdf:nodeID="N8c78831b864542d98fe631ec82c8c3d1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8c3ee82bf509404cb031dea6e8caa4df">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.example.org/ontologies/recruitment#hasStatus"/>
+    <owl:hasValue rdf:resource="http://www.example.org/ontologies/recruitment#shortlisted"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N08eec9e500534525bf876b2de4d67f9d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N7af396b258ea440e862b570162423abe"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Leadership">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#SoftSkill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndcb194c40c0842daa35b67dcb02caa58">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#SoftSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N587d816789f74f00a667ad9c8b4a1bf1">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N173fd659566345748a7eb48d40e679f1">
+    <rdf:first rdf:nodeID="Nebc9051223674481a596494cb23cac0d"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N92fe49295552441da3aa5f81043ef299">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#OnSite"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#NonTechnicalJob">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <owl:equivalentClass rdf:nodeID="N9805380a9be8401289bf8646aa88652f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6f27d1d6bc1e44a08ccec22a01b17846">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#OnSite"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N85bf9fe42c0d4ce3932fc328ed94518e">
+    <rdf:first rdf:nodeID="N7b6609dcb3d6443d8fd5cd1f18edde23"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6ad3f53300e74f8e84b2f2371223c2d2">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Interview"/>
+    <rdf:rest rdf:nodeID="N3a4efe508bad4ce3b51808f782f34e98"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#TechCorp">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Employer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncf70cd11b9e14254a5266c6293d96386">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#TechnicalInterview"/>
+    <rdf:rest rdf:nodeID="N55c5f8e188ba4d6b94196421501a99dc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N61af7740556c4c21b36834a21812f601">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Ndb2380138fa64e5aa7ac37d529f087ff"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncbe2d0829dcd4e65a0baa5c1649aafa1">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Remote"/>
+    <rdf:rest rdf:nodeID="N2967bf463e71470189c6fdb8610a97be"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6b69f7d4169f41d58a36ae3dc6ed9dbe">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#rejected"/>
+    <rdf:rest rdf:nodeID="N61b49eaa8a684d769ff8395c479290c8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9f6e46f6d5fc48cf9b6103b1917d24d5">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdf:rest rdf:nodeID="N16d4403f38a64132ab4883fe46f578d9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4cb4697dcfee44ec9d51de7a58b396bf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N31f4234910d44873877c2536f23bca4a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1059f7c2df4a43b2aa260c8290662bca">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#shortlisted"/>
+    <rdf:rest rdf:nodeID="N1122841566f34f34bd4edd4a4b59bec6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#Employee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <owl:equivalentClass rdf:nodeID="N37e8f1d735dd4a3f96f71da100c5361b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbeb6f7eb2d5c4ef18636c1b454462d71">
+    <rdf:first rdf:nodeID="N83ee4223aa8646f595eb1a43dfc24b5a"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N81685ccca12f4ad3a8dca933b2573e2f">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Person"/>
+    <rdf:rest rdf:nodeID="Nc6e47eaf9c6a4aa8adcd6261e85d35b5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N55c5f8e188ba4d6b94196421501a99dc">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#HRInterview"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.example.org/ontologies/recruitment#JavaSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.example.org/ontologies/recruitment#Java"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0c3fd8dc12e44eb5b83549986a4f3d24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N93480c44af434a8d87a802f19e283d6d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf89565f37e564fa3b9045a5918de45de">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N78687885fddc4dbab85a7d669b60dc13"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neca6584e9e4e4af786eed48bebc2fd7f">
+    <rdf:first rdf:nodeID="Ne03cbdd6d91d4e9a8f89b2790a32b6c6"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc5355197839745b3b9ebc4ec1345cdab">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#rejected"/>
+    <rdf:rest rdf:nodeID="Nb84fc62501bc4654b86da7ba7654492b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4cb44e8f320e4552a15489abb59d282a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nd2d50b99bf264c9a825ec01951779c9b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6385e1f2318149b28a084a0577d15890">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nbd2821d951414d61bac2b4cd00eda441"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N969cab0936464c1f9bf45123fc29395e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N60777689b5394e5fa7920c8299a99ec0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb6fe01eab3144585bcc8633ed8b3d7d0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nb7d1c886bfc14ef5b5a3b8c5ae3421f8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N93480c44af434a8d87a802f19e283d6d">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#JobPosting"/>
+    <rdf:rest rdf:nodeID="Nbe60e761b01a4f7ba1ea54c651918bd7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndf1832954c83428c8c85e8ac3bee6061">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nc0dc87b0997e4f20932903265e3e4e67"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N734720ddf7934a8694fec2a0a4d7d982">
+    <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30000.0</xsd:maxInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfa160a73a8a8417eaf78feb68ec81261">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N40409878addf4c3ea9eec704a2966298"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N40409878addf4c3ea9eec704a2966298">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Application"/>
+    <rdf:rest rdf:nodeID="Nbeb6f7eb2d5c4ef18636c1b454462d71"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N34fa82f93b7f4042991e5222b08a61ba">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#LanguageSkill"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1174db0b64a24826b943cbc4e18c31b2">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Candidate"/>
+    <rdf:rest rdf:nodeID="Neb257b89d53b4e918481e482585b383a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N60602e2789af4ef49fdc0eb4e7098f74">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Qualification"/>
+    <rdf:rest rdf:nodeID="N1bf925c3ab124f519249f48249426544"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N560f7a75d83b4f03b346ab6b9860f764">
+    <rdf:first rdf:resource="http://www.example.org/ontologies/recruitment#Freelance"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nea22588298404fd5867bd90ad7186702">
+    <rdf:first rdf:nodeID="N3abe35673c2b4fad9ff46cbfcc99d2aa"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nebc9051223674481a596494cb23cac0d">
+    <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</xsd:maxExclusive>
+  </rdf:Description>
+</rdf:RDF>
