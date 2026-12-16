@@ -9,4 +9,4 @@ Two practical sessions from the [Euromed Graph Course — Session 7](https://git
 
 Open each OWL file in Protégé, select HermiT and start the reasoner. Each lab README contains the queries, reasoning results and consistency experiments. Perform temporary tests on copies and restore the original axioms afterwards.
 
-The banking exercises were reported completed in Protégé. The recruitment ontology was generated from the course specification and structurally checked; its expected results still require HermiT verification. The banking repository copy includes a datatype correction for the account number. All examples are fictional.
+
