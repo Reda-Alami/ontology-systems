@@ -14,17 +14,6 @@ OWL 2 DL model of the recruitment process, following the [course practical sessi
 
 An application connects a candidate and a job posting. Interviews belong to applications. Property chains recover direct candidate-to-job and candidate-to-employer links, and propagate a job's location from city to country and region. The status enumeration is closed and its six members are distinct. The ontology deliberately does not record protected characteristics. `InternalCandidate` means a candidate who is an employee of some organisation, not necessarily the organisation posting the job.
 
-## Fictional data adaptation
-
-| Course name | Local name |
-|---|---|
-| Anna | Nour |
-| Leo | Adam |
-| Mark | Karim |
-| Tom | Omar |
-| Sara | Sara |
-
-Related application, interview and qualification identifiers, and the email address, were updated consistently. All other data, skill types, employer names, locations, scores and experience values follow the exercise. No explicit contract value is added to Job_DataAnalyst: the existential requirement is satisfied by an unnamed value under the open-world assumption.
 
 ## Reproduce in Protégé
 
